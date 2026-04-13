@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tip Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="overall-cont">
+      <img src="./images/logo.svg" alt="logo" />
+      <div class="overall-box1">
+        <div class="first">
+          <h1>BILL</h1>
+          <div class="input-ig">
+            <img src="./images/icon-dollar.svg" alt="dollar" />
+            <input type="text" id="billInput" class="firstInput" />
+          </div>
+          <div class="buttons">
+            <h1>Select Tip</h1>
+            <div class="but1">
+              <button class="bot" id="bot1">5%</button>
+              <button class="bot" id="bot2">10%</button>
+              <button class="bot" id="bot3">15%</button>
+            </div>
+            <div class="but2">
+              <button class="bot" id="bot4">25%</button>
+              <button class="bot" id="bot5">50%</button>
+              <input type="text" id="repo" class="repo" placeholder="Custom" />
+            </div>
+          </div>
+
+          <div class="nub">
+            <h1>Number of people</h1>
+            <div class="nuI">
+              <img src="./images/icon-person.svg" alt="person" />
+              <input type="text" id="nuIput" class="nui" />
+            </div>
+          </div>
+        </div>
+        <div class="line">
+          <div class="firstText">
+            <p id="sent">Tip amount <br /><span class="rob">/person</span></p>
+            <h1 id="hp">$0.00</h1>
+          </div>
+
+          <div class="secondText">
+            <p id="send">
+              Total Person <br /><span class="rob2">/person</span>
+            </p>
+            <h1 id="ip">$0.00</h1>
+          </div>
+          <div class="Btn">
+            <button class="reset" id="result">Reset</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--<div class="overall-cont">
+      <h1>Tip Calculator</h1>
+      <div class="overall-box1">
+        <p>Bill</p>
+        <div class="input-bill">
+          <div class="input-cont">
+            <img src="./images/icon-dollar.svg" alt="dollar" />
+            <input type="number" id="inputs" step="0.1" />
+          </div>
+        </div>
+        <div class="buttons">
+        <p>select tip</p>
+          <button class="bot" id="bot1">5%</button>
+          <button class="bot" id="bot2">10%</button>
+          <button class="bot" id="bot3">15%</button>
+          <button class="bot" id="bot4">25%</button>
+          <button class="bot" id="bot5">50%</button>
+          <input type="number" id="cusBtn" class="repo" />
+        </div>
+        <div class="nub">
+          <h1>Number of people</h1>
+          <div class="inputs-inputs">
+            <img src="./images/icon-person.svg" alt="person" />
+            <input
+              type="number"
+              id="nubInput"
+              placeholder="Cant be zero"
+              required
+            />
+          </div>
+        </div>
+      </div>
+    </div>-->
+  </body>
+</html>

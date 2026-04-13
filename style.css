@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.overall-cont {
+  width: 100%;
+  height: 80vh;
+  background-color: hsl(172, 67%, 45%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.overall-cont img {
+  width: 70px;
+}
+.overall-box1 {
+  width: 720px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: white;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 30px;
+}
+.overall-box1 h1 {
+  font-size: 20px;
+}
+.first {
+  width: 400px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.input-ig {
+  position: relative;
+}
+
+.input-ig img {
+  width: 10px;
+  position: absolute;
+  left: 10px;
+  top: 30%;
+}
+
+.firstInput {
+  width: 300px;
+  padding: 10px;
+  text-align: right;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+.bot {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  width: 70px;
+  padding: 7px 30px;
+  border-radius: 5px;
+  border: none;
+}
+.bot:hover {
+  color: hsl(185, 41%, 84%);
+}
+.repo {
+  width: 70px;
+  text-align: center;
+}
+
+.nuI {
+  position: relative;
+}
+.nuI img {
+  position: absolute;
+  width: 20px;
+  left: 10px;
+  top: 30%;
+}
+
+.nui {
+  width: 300px;
+  padding: 10px;
+  text-align: right;
+}
+.line {
+  width: 350px;
+  height: 300px;
+  background-color: hsl(183, 100%, 15%);
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 10px;
+}
+.firstText {
+  display: flex;
+  justify-content: space-between;
+}
+.firstText p {
+  color: white;
+}
+.firstText h1 {
+  color: hsl(184, 14%, 56%);
+  font-size: 2rem;
+}
+.rob {
+  color: gray;
+  font-size: 10px;
+}
+.secondText {
+  display: flex;
+  justify-content: space-between;
+}
+.secondText p {
+  color: white;
+}
+.secondText h1 {
+  color: hsl(184, 14%, 56%);
+  font-size: 2rem;
+}
+.rob2 {
+  color: gray;
+  font-size: 10px;
+}
+
+.reset {
+  background-color: hsl(185, 41%, 84%);
+  color: hsl(183, 100%, 15%);
+  font-weight: 500;
+  width: 200px;
+  padding: 10px 10px;
+  border-radius: 10px;
+  border: none;
+}
+.Btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 3rem;
+}
+
+/*.overall-cont h1 {
+  color: white;
+  font-size: 20px;
+  text-align: center;
+}
+.overall-box1 {
+  width: 100%;
+  height: 40vh;
+  border-radius: 7px;
+  border: 1px solid blue;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  padding: 10px;
+}
+.input-cont {
+  position: relative;
+  width: 250px;
+}
+.input-cont img {
+  position: absolute;
+  left: 10px;
+  top: 30%;
+}
+input {
+  width: 300px;
+  padding: 10px 20px;
+}
+.nub h1 {
+  color: red;
+}
+.inputs-inputs {
+  position: relative;
+}
+.inputs-inputs img {
+  position: absolute;
+  left: 10px;
+  top: 30%;
+}
+.bot {
+  background-color: hsl(183, 100%, 15%);
+  color: white;
+  width: 70px;
+  padding: 7px 30px;
+  border-radius: 5px;
+  border: none;
+}
+.bot:hover {
+  color: hsl(185, 41%, 84%);
+}
+.buttons {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 3px;
+}
+.repo {
+  width: 70px;
+}
+.input-bill {
+  width: 100%;
+  border: 2px solid red;
+}*/
+@media screen and (max-width: 375px) {
+  .overall-cont {
+    width: 100%;
+  }
+  .overall-box1 {
+    display: grid;
+    width: 350px;
+    border-radius: 10px;
+  }
+  .first {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+  }
+
+  .line {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .firstText {
+    display: flex;
+    gap: 3rem;
+  }
+  .secondText {
+    display: flex;
+    gap: 3rem;
+  }
+}
